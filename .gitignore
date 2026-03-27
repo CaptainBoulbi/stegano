@@ -1,0 +1,4 @@
+stegano
+*.bin
+message.txt
+*.png
